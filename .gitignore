@@ -1,0 +1,9 @@
+# Binaries
+users-api
+*.exe
+
+# Build cache
+*.out
+
+# Environment files
+.env
